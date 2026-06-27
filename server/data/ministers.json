@@ -1,0 +1,72 @@
+[
+  {
+    "id": "education",
+    "name": "Dharmendra Pradhan",
+    "title": "Minister of Education",
+    "category": "Education",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Dharmendra_Pradhan_%28cropped%29.jpg/220px-Dharmendra_Pradhan_%28cropped%29.jpg"
+  },
+  {
+    "id": "health",
+    "name": "J. P. Nadda",
+    "title": "Minister of Health and Family Welfare",
+    "category": "Health",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/JP_Nadda_%28cropped%29.jpg/220px-JP_Nadda_%28cropped%29.jpg"
+  },
+  {
+    "id": "defence",
+    "name": "Rajnath Singh",
+    "title": "Minister of Defence",
+    "category": "Defence",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Rajnath_Singh_%28cropped%29.jpg/220px-Rajnath_Singh_%28cropped%29.jpg"
+  },
+  {
+    "id": "finance",
+    "name": "Nirmala Sitharaman",
+    "title": "Minister of Finance",
+    "category": "Finance",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Nirmala_Sitharaman_%28cropped%29.jpg/220px-Nirmala_Sitharaman_%28cropped%29.jpg"
+  },
+  {
+    "id": "home",
+    "name": "Amit Shah",
+    "title": "Minister of Home Affairs",
+    "category": "Home Affairs",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Amit_Shah_%28cropped%29.jpg/220px-Amit_Shah_%28cropped%29.jpg"
+  },
+  {
+    "id": "external",
+    "name": "S. Jaishankar",
+    "title": "Minister of External Affairs",
+    "category": "External Affairs",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Subrahmanyam_Jaishankar_%28cropped%29.jpg/220px-Subrahmanyam_Jaishankar_%28cropped%29.jpg"
+  },
+  {
+    "id": "agriculture",
+    "name": "Shivraj Singh Chouhan",
+    "title": "Minister of Agriculture and Farmers' Welfare",
+    "category": "Agriculture",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Shivraj_Singh_Chouhan_%28cropped%29.jpg/220px-Shivraj_Singh_Chouhan_%28cropped%29.jpg"
+  },
+  {
+    "id": "railways",
+    "name": "Ashwini Vaishnaw",
+    "title": "Minister of Railways",
+    "category": "Railways",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Ashwini_Vaishnaw_%28cropped%29.jpg/220px-Ashwini_Vaishnaw_%28cropped%29.jpg"
+  },
+  {
+    "id": "environment",
+    "name": "Bhupender Yadav",
+    "title": "Minister of Environment, Forest and Climate Change",
+    "category": "Environment",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Bhupender_Yadav_%28cropped%29.jpg/220px-Bhupender_Yadav_%28cropped%29.jpg"
+  },
+  {
+    "id": "women",
+    "name": "Annapurna Devi",
+    "title": "Minister of Women and Child Development",
+    "category": "Women & Child",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Annapurna_Devi_%28cropped%29.jpg/220px-Annapurna_Devi_%28cropped%29.jpg"
+  }
+]

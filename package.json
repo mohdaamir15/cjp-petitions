@@ -1,0 +1,16 @@
+{
+  "name": "cjp-petitions",
+  "version": "1.0.0",
+  "description": "Cockroach Janta Party - Petition portal for Indian ministers",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm run start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
